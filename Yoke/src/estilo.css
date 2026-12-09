@@ -1,0 +1,36 @@
+/*Reset*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/*Cores*/
+:root {
+
+/* Cores principais */
+  --cor-primaria: #0FB398;
+  --cor-secundaria: #55C6B5;
+
+  /* Cores de texto */
+  --cor-texto: #14201E;
+  --cor-texto-secundario: #414D4B;
+
+  /* Fundos */
+  --cor-fundo: #F6F8F7;
+  --cor-cartao: #FFFFFF;
+  --cor-fundo-icone: #C9EBE5;
+
+  /* Bordas e elementos secundários */
+  --cor-borda: #D2D9DF;
+  --cor-cinza: #D2D9DF;
+  --cor-cinza-medio: #798596;
+  --cor-cinza-escuro: #657285;
+}
