@@ -1,36 +1,139 @@
-/*Reset*/
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --cor-primaria: #0FB398;
+  --cor-texto: #14201E;
+  --cor-texto-secundario: #414D4B;
+  --cor-fundo: #F6F8F7;
+  --cor-cartao: #FFFFFF;
+  --cor-fundo-icone: #E3F6F2;
+  --cor-borda: #E2E8F0;
+  --cor-cinza-medio: #798596;
+  --cor-cinza-escuro: #657285;
+}
+
 * {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  background-color: var(--cor-fundo);
+  background-color: #EAEFEF;
   color: var(--cor-texto);
-  font-family: Arial, sans-serif;
-  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
 }
 
-/*Cores*/
-:root {
+.app-container {
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(18, 27, 25, 0.55);
+  max-width: 420px;
+  min-height: 90vh;
+  border-radius: 15px;
+  background-color: var(--cor-fundo);
+  padding: 24px 33px;
+  display: flex;
+  flex-direction: column;
+}
 
-/* Cores principais */
-  --cor-primaria: #0FB398;
-  --cor-secundaria: #55C6B5;
+.titulo-pagina {
+  font-size: 25px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 8px;
+}
 
-  /* Cores de texto */
-  --cor-texto: #14201E;
-  --cor-texto-secundario: #414D4B;
+.logo-texto {
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+  margin: 10px 0 35px;
+}
 
-  /* Fundos */
-  --cor-fundo: #F6F8F7;
-  --cor-cartao: #FFFFFF;
-  --cor-fundo-icone: #C9EBE5;
+.subtitulo-pagina {
+  font-size: 15px;
+  color: var(--cor-texto-secundario);
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 24px;
+}
 
-  /* Bordas e elementos secundários */
-  --cor-borda: #D2D9DF;
-  --cor-cinza: #D2D9DF;
-  --cor-cinza-medio: #798596;
-  --cor-cinza-escuro: #657285;
+.lista-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-sonho {
+  background-color: var(--cor-cartao);
+  border: 1.5px solid var(--cor-borda);
+  border-radius: 14px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.card-sonho.ativo {
+  border-color: var(--cor-primaria);
+  background-color: #F2FBF9;
+}
+
+.card-icone {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--cor-fundo-icone);
+  color: var(--cor-primaria);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.card-titulo {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.card-descricao {
+  font-size: 13px;
+  color: var(--cor-cinza-escuro);
+}
+
+.paginacao-passos {
+  margin-top: auto;
+  padding-top: 24px;
+  text-align: center;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 99px;
+  background-color: var(--cor-borda);
+}
+
+.dot.ativo {
+  width: 18px;
+  background-color: var(--cor-primaria);
+}
+
+.texto-passo {
+  font-size: 12px;
+  color: var(--cor-cinza-medio);
 }
