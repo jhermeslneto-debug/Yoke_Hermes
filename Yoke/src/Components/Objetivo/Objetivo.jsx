@@ -45,13 +45,15 @@ export function Objetivo({ sonhoEscolhido, onVoltar }) {
       <form className="formulario-campos" onSubmit={handleContinuar}>
         <CampoInput
           id="idade"
+          type='text'
           value={idade}
           onChange={setIdade}
           required
         />
+        <h2 className='subtitulo-pagina2'>Ex: 10% ao ano é um bom rendimento parecido com o CDI hoje.</h2>
       </form>
 
-      <h2 className='subtitulo-pagina2'>Ex: 10% ao ano é um bom rendimento parecido com o CDI hoje.</h2>
+      
 
       <BotaoContinuar texto="Continuar" />
     </div>
