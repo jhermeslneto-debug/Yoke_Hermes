@@ -1,6 +1,19 @@
-export function Card ({ icone, titulo, descricao, onClick }) {
+export function Card({ icone, titulo, descricao, onClick }) {
+  function handleKeyDown(e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault()
+      onClick()
+    }
+  }
+
   return (
-    <div className="card-sonho" onClick={onClick}>
+    <div
+      className="card-sonho"
+      role="button"
+      tabIndex={0}
+      onClick={onClick}
+      onKeyDown={handleKeyDown}
+    >
       <div className="card-icone">
         {icone}
       </div>
