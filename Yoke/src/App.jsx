@@ -1,21 +1,14 @@
 import { useState } from 'react'
-import { CardSonho } from './Components/Card_Sonho/Card_Sonho'
-import { opcoesSonhos } from './data/Sonhos'
+import { Header } from './Components/Header/Header'
+import { CardSonho } from './Components/CardSonho/CardSonho'
+import { opcoesSonhos } from './Sonhos/Sonhos.jsx'
 
 export default function App() {
   const [sonhoSelecionado, setSonhoSelecionado] = useState(null)
 
   return (
     <main className="app-container">
-      {/* Logo e Títulos */}
-      <header>
-        <h1 className="logo-texto">AJ1</h1>
-        <h2 className="titulo-pagina">Meu Futuro Yoke</h2>
-        <p className="subtitulo-pagina">
-          Olá! Para começar, conte pra gente: qual <br/>
-          o seu maior sonho?
-        </p>
-      </header>
+      <Header/>
 
       {/* Lista com os 3 Cartões */}
       <section className="lista-cards">

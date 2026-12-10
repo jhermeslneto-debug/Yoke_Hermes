@@ -1,10 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
+  /*Cores Principais*/
   --cor-primaria: #0FB398;
+  --cor-fundo: #F6F8F7;
+  /*Cores dos Textos*/
   --cor-texto: #14201E;
   --cor-texto-secundario: #414D4B;
-  --cor-fundo: #F6F8F7;
+  /*Cores Cards*/
   --cor-cartao: #FFFFFF;
   --cor-fundo-icone: #E3F6F2;
   --cor-borda: #E2E8F0;
@@ -12,8 +15,10 @@
   --cor-cinza-escuro: #657285;
 }
 
+/*Reset*/
+
 * {
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -27,6 +32,8 @@ body {
   min-height: 100vh;
 }
 
+/*Containers*/
+
 .app-container {
   width: 100%;
   box-shadow: 0 4px 12px rgba(18, 27, 25, 0.55);
@@ -39,6 +46,8 @@ body {
   flex-direction: column;
 }
 
+/*Estilos de Textos*/
+
 .titulo-pagina {
   font-size: 25px;
   font-weight: 800;
@@ -50,7 +59,7 @@ body {
   font-size: 40px;
   font-weight: 800;
   text-align: center;
-  margin: 10px 0 35px;
+  margin: 2px 0 35px;
 }
 
 .subtitulo-pagina {
@@ -61,11 +70,7 @@ body {
   margin-bottom: 24px;
 }
 
-.lista-cards {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
+/*Organização dos Cards*/
 
 .card-sonho {
   background-color: var(--cor-cartao);
@@ -79,9 +84,10 @@ body {
   cursor: pointer;
 }
 
-.card-sonho.ativo {
-  border-color: var(--cor-primaria);
-  background-color: #F2FBF9;
+.lista-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 .card-icone {
@@ -97,9 +103,11 @@ body {
   font-size: 18px;
 }
 
+/*Formataçao do texto do card*/
+
 .card-titulo {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 800;
   margin-bottom: 4px;
 }
 
@@ -107,6 +115,13 @@ body {
   font-size: 13px;
   color: var(--cor-cinza-escuro);
 }
+
+.card-sonho.ativo {
+  border-color: var(--cor-primaria);
+  background-color: #F2FBF9;
+}
+
+/* Paginação / Indicador de Passos */
 
 .paginacao-passos {
   margin-top: auto;
