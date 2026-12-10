@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Header } from './Components/Header/Header'
 import { ListaCards } from './Components/ListaCards/ListaCards'
-import { Formulario } from './Components/Formulario/Formulario'
+import { Formulario } from './Formulario.jsx'
+import { Footer } from './Components/Footer/Footer.jsx'
 
 export default function App() {
   const [sonhoSelecionado, setSonhoSelecionado] = useState(null)
@@ -14,14 +15,7 @@ export default function App() {
 
           <ListaCards aoSelecionar={(item) => setSonhoSelecionado(item)} />
 
-          <footer className="paginacao-passos">
-            <div className="dots">
-              <span className="dot ativo"></span>
-              <span className="dot"></span>
-              <span className="dot"></span>
-            </div>
-            <span className="texto-passo">Passo 1 de 3</span>
-          </footer>
+          <Footer/>
         </>
       ) : (
         <Formulario

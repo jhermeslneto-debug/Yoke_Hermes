@@ -1,11 +1,11 @@
-import { CardSonho } from '../CardSonho/CardSonho'
-import { opcoesSonhos } from '../../data/Sonhos.jsx'
+import { opcoesSonhos } from '../../OpcoesSonho/Sonhos.jsx'
+import { Card } from '../Card/Card.jsx'
 
 export function ListaCards({ aoSelecionar }) {
   return (
     <section className="lista-cards">
       {opcoesSonhos.map((item) => (
-        <CardSonho
+        <Card
           key={item.id}
           icone={item.icone}
           titulo={item.titulo}

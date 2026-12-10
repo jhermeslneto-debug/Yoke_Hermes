@@ -155,6 +155,61 @@ body {
   color: var(--cor-cinza-medio);
 }
 
+/*Seugunda Página*/
+
+/*Topo Titulos e setinha*/
+
+.titulo-topo {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--cor-texto);
+}
+
+.topo-formulario {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.btn-voltar {
+  position: absolute;
+  left: 0;
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--cor-texto);
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/*Barra de progresso*/
+
+.texto-etapa {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cor-texto-secundario);
+  margin-bottom: 8px;
+}
+
+.barra-progresso {
+  width: 100%;
+  height: 5px;
+  background-color: #ddf0ec;
+  border-radius: 99px;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.barra-preenchida {
+  width: 33%;
+  background-color: var(--cor-primaria);
+  height: 100%;
+  border-radius: 99px;
+}
+
 /* Responsividade para Celulares */
 @media (max-width: 480px) {
   body {

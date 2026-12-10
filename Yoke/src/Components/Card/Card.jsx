@@ -1,4 +1,4 @@
-export function CardSonho({ icone, titulo, descricao, onClick }) {
+export function Card ({ icone, titulo, descricao, onClick }) {
   return (
     <div className="card-sonho" onClick={onClick}>
       <div className="card-icone">
