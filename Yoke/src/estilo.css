@@ -2,14 +2,14 @@
 
 :root {
   /*Cores Principais*/
-  --cor-primaria: #10a78d;
-  --cor-fundo: #dee0df;
+  --cor-primaria: #0FB398;
+  --cor-fundo: #EAEFEF;
   /*Cores dos Textos*/
   --cor-texto: #14201E;
   --cor-texto-secundario: #414D4B;
   /*Cores Cards*/
   --cor-cartao: #ffffff;
-  --cor-fundo-icone: #E3F6F2;
+  --cor-fundo-icone: #e0faf4;
   --cor-borda: #E2E8F0;
   --cor-cinza-medio: #798596;
   --cor-cinza-escuro: #657285;
@@ -91,7 +91,7 @@ body {
   background-color: var(--cor-cartao);
   border: 1.5px solid var(--cor-borda);
   border-radius: 14px;
-  padding: 20px 45px;
+  padding: 20px 38px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -169,15 +169,6 @@ body {
   color: var(--cor-cinza-medio);
 }
 
-/* Acessibilidade */
-
-.card-sonho:focus-visible,
-.btn-voltar:focus-visible,
-.campo input:focus-visible,
-.btn-continuar:focus-visible {
-  outline: 2px solid var(--cor-primaria);
-  outline-offset: 3px;
-}
 
 /* Segunda Página */
 
@@ -492,4 +483,14 @@ body {
   .sucessao-titulo {
     font-size: 20px;
   }
+}
+
+/* Acessibilidade */
+
+.card-sonho:focus-visible,
+.btn-voltar:focus-visible,
+.campo input:focus-visible,
+.btn-continuar:focus-visible {
+  outline: 2px solid var(--cor-primaria);
+  outline-offset: 3px;
 }
