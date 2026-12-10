@@ -29,7 +29,9 @@ body {
   color: var(--cor-texto);
   display: flex;
   justify-content: center;
+  align-items: center;
   min-height: 100vh;
+  padding: 16px;
 }
 
 /*Containers*/
@@ -41,7 +43,7 @@ body {
   min-height: 90vh;
   border-radius: 15px;
   background-color: var(--cor-fundo);
-  padding: 24px 33px;
+  padding: 24px 40px;
   display: flex;
   flex-direction: column;
 }
@@ -151,4 +153,41 @@ body {
 .texto-passo {
   font-size: 12px;
   color: var(--cor-cinza-medio);
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 480px) {
+  body {
+    padding: 0;
+    background-color: var(--cor-fundo);
+  }
+
+  .app-container {
+    max-width: 100%;
+    min-height: 100vh;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 24px 24px;
+  }
+
+  .logo-texto {
+    font-size: 32px;
+    margin-bottom: 24px;
+  }
+
+  .titulo-pagina {
+    font-size: 22px;
+  }
+
+  .subtitulo-pagina {
+    font-size: 13.5px;
+  }
+}
+
+/* Ajuste para tablets */
+@media (min-width: 481px) and (max-width: 900px) {
+  .app-container {
+    max-width: 520px;
+    max-height: 800px;
+  }
 }
